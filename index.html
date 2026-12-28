@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Suncool Dijital Katalog 2026</title>
 <meta name="description" content="Suncool şemsiye kataloğu — sayfaları çevirerek inceleyin.">
-<meta property="og:title" content="Suncool Dijital Katalog"><meta property="og:image" content="pages/p-01.jpg">
+<meta property="og:title" content="Suncool Dijital Katalog"><meta property="og:image" content="https://ezgiuysalkr.github.io/suncool-katalog/pages/p-01.jpg?v=3">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;color:#f4efe8;font-family:system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
 body{background:#14110e url(bg.jpg) center/cover fixed}
@@ -37,14 +37,14 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse
 <div id="load">SUNCOOL</div>
 <div id="top"><div id="brand"><b>SUNCOOL</b><small>Gölgenin en şık hâli</small></div><a id="wa" href="https://wa.me/905396534080" target="_blank" rel="noopener">WhatsApp 0539 653 40 80</a></div>
 <div id="stage"><div id="book"></div></div>
-<div id="bar"><button id="prev" aria-label="Önceki">‹</button><span id="cnt">1 / 24</span><button id="next" aria-label="Sonraki">›</button><button id="zm" aria-label="Yakınlaştır">🔍</button><button id="fs" aria-label="Tam ekran">⛶</button></div>
+<div id="bar"><button id="prev" aria-label="Önceki">‹</button><span id="cnt">1 / 36</span><button id="next" aria-label="Sonraki">›</button><button id="zm" aria-label="Yakınlaştır">🔍</button><button id="fs" aria-label="Tam ekran">⛶</button></div>
 <div id="hint">Sayfaları kenarından sürükleyerek veya oklarla çevirebilirsiniz</div>
 <div id="zv"><div id="zs"><img id="zi" alt=""></div><div id="zt"><button id="zp">‹</button><span id="zc"></span><button id="zn">›</button><button id="zo">−</button><button id="zpl">+</button><button id="zx">✕</button></div></div>
 <script src="lib/page-flip.browser.js"></script>
 <script>
-const N=24,W=595,H=842;
+const N=36,W=595,H=842;
 let book=document.getElementById('book');const pages=[];
-function buildPages(){book.innerHTML='';pages.length=0;for(let i=1;i<=N;i++){const d=document.createElement('div');d.className='pg';const im=new Image();im.src='pages/p-'+String(i).padStart(2,'0')+'.jpg';im.alt='Sayfa '+i;im.draggable=false;d.appendChild(im);book.appendChild(d);pages.push(d);}}
+function buildPages(){book.innerHTML='';pages.length=0;for(let i=1;i<=N;i++){const d=document.createElement('div');d.className='pg';const im=new Image();im.src='pages/p-'+String(i).padStart(2,'0')+'.jpg?v=3';im.alt='Sayfa '+i;im.draggable=false;d.appendChild(im);book.appendChild(d);pages.push(d);}}
 buildPages();
 function size(){const s=document.getElementById('stage');const aw=s.clientWidth,ah=s.clientHeight;const portrait=aw<ah*1.0||aw<700;
  let h=Math.min(ah-24,(portrait?aw:aw/2)*H/W);return {w:Math.floor(h*W/H),h:Math.floor(h)};}
@@ -77,7 +77,7 @@ const zv=document.getElementById('zv'),zi=document.getElementById('zi'),zs=docum
 let zp=0,zscale=1;
 function zbase(){return Math.min(zs.clientWidth,(zs.clientHeight)*W/H);}
 function zapply(){zi.style.width=(zbase()*zscale)+'px';}
-function zshow(){zi.src='hi/h-'+String(zp+1).padStart(2,'0')+'.jpg';zc.textContent=(zp+1)+' / '+N;zscale=1;zapply();zs.scrollTop=0;zs.scrollLeft=0;}
+function zshow(){zi.src='hi/h-'+String(zp+1).padStart(2,'0')+'.jpg?v=3';zc.textContent=(zp+1)+' / '+N;zscale=1;zapply();zs.scrollTop=0;zs.scrollLeft=0;}
 function zgo(d){zp=Math.max(0,Math.min(N-1,zp+d));zshow();}
 function openZ(){zp=pf.getCurrentPageIndex();zv.classList.add('on');zshow();}
 function closeZ(){zv.classList.remove('on');}
