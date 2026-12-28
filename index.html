@@ -2,70 +2,141 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Suncool Dijital Katalog 2026</title>
-<meta name="description" content="Suncool şemsiye kataloğu — sayfaları çevirerek inceleyin.">
-<meta property="og:title" content="Suncool Dijital Katalog"><meta property="og:image" content="https://ezgiuysalkr.github.io/suncool-katalog/pages/p-01.jpg?v=3">
+<meta name="description" content="Yandan gövdeli, teleskopik, klasik ipli, ahşap ve ekonomik şemsiyeler. Ölçüler, renkler, kaideler ve garanti bilgisi. Fiyat için WhatsApp 0539 653 40 80.">
+<meta name="theme-color" content="#14110e">
+<link rel="canonical" href="https://ezgiuysalkr.github.io/suncool-katalog/">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:url" content="https://ezgiuysalkr.github.io/suncool-katalog/">
+<meta property="og:title" content="Suncool Şemsiye Kataloğu"><meta property="og:description" content="Modelleri, ölçüleri ve renkleri inceleyin, fiyatı WhatsApp'tan sorun.">
+<meta property="og:image" content="https://ezgiuysalkr.github.io/suncool-katalog/paylasim.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="pages/p-01.webp?v=4">
 <style>
-*{box-sizing:border-box}html,body{margin:0;height:100%;color:#f4efe8;font-family:system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
-body{background:#14110e url(bg.jpg) center/cover fixed}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overscroll-behavior:none;color:#f4efe8;font-family:system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
+body{display:flex;flex-direction:column;height:100dvh;background:#14110e url(bg.jpg) center/cover fixed}
 body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(30,22,14,.15),rgba(14,10,6,.7) 85%);z-index:0}
 #top,#stage,#bar,#hint{position:relative;z-index:1}
-#top{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 22px}
+#top{height:64px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 22px}
 #brand{display:flex;flex-direction:column;line-height:1.1}
 #brand b{font-family:Georgia,'Playfair Display',serif;font-size:24px;letter-spacing:.2em;font-weight:500}
 #brand small{font-family:Georgia,serif;font-style:italic;font-size:12px;color:#e6d9c2;opacity:.9;margin-top:3px}
 #wa{background:#25d366;color:#06310f;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:22px;font-size:14px;box-shadow:0 2px 10px rgba(0,0,0,.35)}
-#stage{height:calc(100% - 64px - 64px);display:flex;align-items:center;justify-content:center}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
 #book{margin:auto;transition:transform .6s ease;filter:drop-shadow(0 22px 28px rgba(0,0,0,.6))}
-#bar{height:64px;display:flex;align-items:center;justify-content:center;gap:14px}
-#bar button{background:rgba(244,239,232,.12);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(244,239,232,.25);border-radius:50%;width:40px;height:40px;font-size:20px;cursor:pointer}
-#bar button:hover{background:rgba(244,239,232,.28)}
+#bar{height:64px;flex:none;display:flex;align-items:center;justify-content:center;gap:26px;padding:0 10px}#nav,#act{display:flex;align-items:center;gap:10px}
+#nav button{display:grid;place-items:center;flex:none;padding:0;background:rgba(244,239,232,.12);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(244,239,232,.25);border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer}
+#nav button:hover,#act button:hover{background:rgba(244,239,232,.28)}
 #cnt{min-width:80px;text-align:center;font-family:Georgia,serif;letter-spacing:.08em;font-size:14px;color:#e6d9c2}
 #hint{position:absolute;bottom:68px;left:0;right:0;text-align:center;font-size:12px;color:#e6d9c2;opacity:.75;pointer-events:none;transition:opacity 1s;z-index:2}
 .pg{background:#fff}.pg img{width:100%;height:100%;display:block;-webkit-user-drag:none;user-select:none}
 #load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#14110e;z-index:9;font-family:Georgia,serif;letter-spacing:.2em}
-@media(max-height:500px){#top,#bar{height:44px}#brand small{display:none}#brand b{font-size:16px}#wa{padding:5px 10px;font-size:12px}#bar button{width:34px;height:34px;font-size:16px}#hint{display:none}#zt{height:46px}#stage{height:calc(100% - 88px)}}
+@media(max-height:500px){#top,#bar{height:44px}#brand small{display:none}#brand b{font-size:16px}#wa{padding:5px 10px;font-size:12px}#nav button{width:36px;height:34px;font-size:16px}#hint{display:none}#zt{height:46px}#act{gap:6px}#act button,#act a{height:34px;font-size:13px;padding:0 10px}}
 @media(min-width:601px){#hint{top:24px;bottom:auto}}
-@media(max-width:600px){#brand b{font-size:19px}#brand small{font-size:11px}#wa{font-size:12px;padding:7px 11px}#top{padding:0 12px}}
+@media(max-width:600px){#brand b{font-size:19px}#brand small{font-size:11px}#wa{font-size:12px;padding:9px 12px}#top{padding:0 12px}}
+@media(max-width:760px) and (min-height:501px){#top{height:56px}#bar{height:auto;flex-direction:column;gap:10px;padding:4px 12px calc(12px + env(safe-area-inset-bottom))}#nav{gap:12px}#act{width:100%}#act button,#act a{flex:1}#hint{bottom:122px}}
 #zv{position:fixed;inset:0;z-index:20;background:rgba(10,8,6,.96);display:none;flex-direction:column}
 #zv.on{display:flex}
-#zs{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom;text-align:center}
+#zs{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;text-align:center}
 #zs img{display:block;margin:0 auto;max-width:none;background:#fff}
-#zt{height:56px;display:flex;align-items:center;justify-content:center;gap:10px;background:#111}
+#zt{height:calc(60px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);flex:none;display:flex;align-items:center;justify-content:center;gap:10px;background:#111}
 #zt button{background:rgba(244,239,232,.15);color:#fff;border:1px solid rgba(244,239,232,.3);border-radius:10px;min-width:44px;height:40px;font-size:20px}
 #zt span{min-width:64px;text-align:center;font-size:14px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#act button,#act a{height:46px;display:flex;align-items:center;justify-content:center;border-radius:23px;padding:0 18px;font:600 15px system-ui,Segoe UI,Arial,sans-serif;white-space:nowrap;cursor:pointer;text-decoration:none;background:rgba(244,239,232,.14);color:#fff;border:1px solid rgba(244,239,232,.3)}
+#act a{background:#25d366;border-color:#25d366;color:#06310f}
+:focus-visible{outline:3px solid #f0c987;outline-offset:2px}
+.sheet{position:fixed;inset:0;z-index:30;display:none;background:rgba(10,8,6,.6);align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.box{background:#f7f3ec;color:#2a241c;width:100%;max-width:900px;max-height:88dvh;display:flex;flex-direction:column;border-radius:18px 18px 0 0}
+@media(min-width:761px){.sheet{align-items:center}.box{border-radius:18px;max-height:84dvh}}
+.box header{display:flex;align-items:center;justify-content:space-between;padding:12px 12px 8px 20px}
+.box h2{font:500 24px Georgia,serif;margin:0}.box h3{font:500 19px Georgia,serif;margin:18px 0 8px}
+.x{width:44px;height:44px;border:0;border-radius:50%;background:#e9e1d3;color:#2a241c;display:grid;place-items:center;cursor:pointer}
+.in{overflow:auto;padding:0 20px calc(24px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+#mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+#mg button{padding:0;border:1px solid #ddd2bf;border-radius:10px;overflow:hidden;background:#fff;text-align:left;cursor:pointer;color:inherit;font:inherit}
+#mg img{width:100%;aspect-ratio:4/3;object-fit:contain;padding:8px;display:block;background:#fff}
+#mg b,#mg small{display:block;padding:0 10px}#mg b{padding-top:8px;font-size:15px}#mg small{padding-bottom:10px;font-size:13px;color:#6a5e4c}
+#gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+#gl button,#gl a{min-height:46px;padding:0 14px;display:flex;align-items:center;border:1px solid #ddd2bf;border-radius:10px;background:#fff;color:inherit;font:15px system-ui,Segoe UI,Arial,sans-serif;text-align:left;text-decoration:none;cursor:pointer}
+#chips{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 12px;flex:none}
+#chips button{flex:none;height:44px;padding:0 16px;border-radius:22px;border:1px solid #cdbfa8;background:#fff;color:#2a241c;font:15px system-ui,Segoe UI,Arial,sans-serif;cursor:pointer}
+#chips button[aria-pressed=true]{background:#5b2230;border-color:#5b2230;color:#fff}
+#sz p{font-size:15px;line-height:1.5;margin:6px 0}
+#sz table{width:100%;border-collapse:collapse;font-size:16px}#sz th{text-align:left;font-size:13px;font-weight:600;color:#6a5e4c}#sz th,#sz td{padding:10px 8px;border-bottom:1px solid #ddd2bf}#sz td:first-child{font-weight:700;white-space:nowrap}
+.go{display:flex;gap:10px;margin-top:18px}.go>*{flex:1;height:48px;display:flex;align-items:center;justify-content:center;border-radius:24px;border:1px solid #cdbfa8;background:#fff;color:#2a241c;font:600 15px system-ui,Segoe UI,Arial,sans-serif;text-decoration:none;cursor:pointer}.go a{background:#25d366;border-color:#25d366;color:#06310f}
+@media(max-width:600px){#mg{grid-template-columns:1fr 1fr}#sz thead{display:none}#sz tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;background:#fff;border:1px solid #ddd2bf;border-radius:12px;padding:12px 14px;margin-bottom:10px}#sz tbody,#sz table{display:block}#sz td{display:flex;justify-content:space-between;gap:8px;border:0;padding:2px 0;white-space:nowrap}#sz td:before{content:attr(data-l);color:#6a5e4c;font-size:14px;font-weight:400;white-space:normal}#sz td:first-child{grid-column:1/-1;font-size:19px;justify-content:flex-start}#sz td:first-child:before{content:none}}
+@media(max-height:500px){#act{gap:6px}#act button,#act a{height:36px;font-size:14px;padding:0 14px}}
+@media(max-width:380px){#nav{gap:7px!important}#cnt{min-width:64px}}
+@media(max-width:360px){#sz tr{grid-template-columns:1fr}#act button,#act a{padding:0 8px;font-size:14px}}
+#msg{position:fixed;left:50%;bottom:140px;transform:translateX(-50%);background:#f7f3ec;color:#2a241c;padding:12px 18px;border-radius:22px;z-index:40;font-size:15px;opacity:0;pointer-events:none;transition:opacity .3s;max-width:90vw}#msg.on{opacity:1}
 </style></head><body>
 <div id="load">SUNCOOL</div>
 <div id="top"><div id="brand"><b>SUNCOOL</b><small>Gölgenin en şık hâli</small></div><a id="wa" href="https://wa.me/905396534080" target="_blank" rel="noopener">WhatsApp 0539 653 40 80</a></div>
 <div id="stage"><div id="book"></div></div>
-<div id="bar"><button id="prev" aria-label="Önceki">‹</button><span id="cnt">1 / 36</span><button id="next" aria-label="Sonraki">›</button><button id="zm" aria-label="Yakınlaştır">🔍</button><button id="fs" aria-label="Tam ekran">⛶</button></div>
+<div id="bar"><div id="nav"><button id="prev" aria-label="Önceki sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="cnt">1 / 36</span><button id="next" aria-label="Sonraki sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button id="zm" aria-label="Sayfayı büyüt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8M10.5 8v5M8 10.5h5"/></svg></button><button id="sh" aria-label="Bu sayfayı paylaş"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5L12 3.5l4 4M5 12v8h14v-8"/></svg></button><button id="fs" aria-label="Tam ekran"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button></div>
+<div id="act"><button id="bm">Modeller</button><button id="bs">Ölçüler</button><a id="fy" href="https://wa.me/905396534080" target="_blank" rel="noopener">Fiyat iste</a></div></div>
 <div id="hint">Sayfaları kenarından sürükleyerek veya oklarla çevirebilirsiniz</div>
-<div id="zv"><div id="zs"><img id="zi" alt=""></div><div id="zt"><button id="zp">‹</button><span id="zc"></span><button id="zn">›</button><button id="zo">−</button><button id="zpl">+</button><button id="zx">✕</button></div></div>
+<div id="zv"><div id="zs"><img id="zi" alt=""></div><div id="zt"><button id="zp" aria-label="Önceki sayfa">‹</button><span id="zc"></span><button id="zn" aria-label="Sonraki sayfa">›</button><button id="zo" aria-label="Küçült">−</button><button id="zpl" aria-label="Büyüt">+</button><button id="zx" aria-label="Kapat">✕</button></div></div>
+<div class="sheet" id="sm" role="dialog" aria-modal="true" aria-label="Modeller"><div class="box"><header><h2>Modeller</h2><button class="x" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="in"><div id="mg"></div><h3>Rehber ve bilgiler</h3><div id="gl"></div></div></div></div>
+<div class="sheet" id="ss" role="dialog" aria-modal="true" aria-label="Ölçüler"><div class="box"><header><h2>Ölçüler</h2><button class="x" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div id="chips"></div><div class="in" id="sz"></div></div></div>
+<div id="msg" role="status"></div>
 <script src="lib/page-flip.browser.js"></script>
 <script>
-const N=36,W=595,H=842;
+const N=36,W=595,H=842,V='.webp?v=4',WA='https://wa.me/905396534080?text=';
+// Modeller: n ad, k kısa bilgi, p katalog sayfaları, c sütunlar, r satırlar (cm), t notlar. Değerler basılı katalogla aynıdır.
+const TC=['Ölçü','Yükseklik','Alt açıklık','Kapalı boy','Saçak','Ağırlık','Mermer'],KC=['Ölçü','Yükseklik','Alt açıklık','Kapalı boy','Ağırlık'],YC=['Ölçü','Yükseklik','Saçaklı alt açıklık','Saçaksız alt açıklık','Kapalı boy','Ağırlık'];
+const TEAK=['Kapalı boy 265 cm, direk Ø 50 mm, 8 kol, teak gövde.','Kaide: Ø 60 cm tekerlekli mozaik beton, 70 kg.'];
+const MODELS=[
+{n:'Yandan Gövdeli',k:'2,5 · 3 · 3,5 m kare',p:[6,7],s:7,g:[{c:['Ölçü','Direk','Üst yükseklik','Alt açıklık','Ağırlık'],r:['2,5 × 2,5 m|275|270|190|24 kg','3 × 3 m|295|290|190|27 kg','3,5 × 3,5 m|320|315|190|31 kg']}],t:['Kaide: 85×85 cm, frenli tekerlekli, toplam 177 kg (şemsiye hariç). Flanş seçeneği vardır.','2×2 m özel ölçü olarak üretilir.']},
+{n:'Teleskopik Lüks',k:'3×3 m’den 6×6 m’ye',p:[10],s:10,g:[{c:TC,r:['3 × 3 m|285|200|357|30|35 kg|4 × 38 kg','3 × 4 m|350|210|410|30|46,5 kg|4 × 38 kg','3,5 × 3,5 m|320|220|400|35|40 kg|4 × 38 kg','4 × 4 m|350|210|410|30|46,5 kg|4 × 38 kg','4 × 5 m|380|230|485|35|64 kg|8 × 38 kg','4,5 × 4,5 m|380|230|485|35|64 kg|8 × 38 kg','5 × 5 m|380|230|485|35|64 kg|8 × 38 kg','6 × 5 m|361|216|496|35|85 kg|8 × 55 kg','6 × 6 m|370|225|505|35|85 kg|8 × 55 kg']}],t:['Direk Ø 90 mm, et kalınlığı 4 mm.','Kaide: 85×85 cm; 6×5 ve 6×6 m’de 100×100 cm.']},
+{n:'Teleskopik Eko',k:'3×3 m’den 4×4 m’ye',p:[11],s:11,g:[{c:TC,r:['3 × 3 m|290|200|300|35|30 kg|4 × 38 kg','3 × 4 m|325|210|400|30|40 kg|4 × 38 kg','3,5 × 3,5 m|315|200|350|35|34 kg|4 × 38 kg','4 × 4 m|325|210|400|30|40 kg|4 × 38 kg']}],t:['Direk Ø 80 mm, et kalınlığı 2,5 mm.','Kaide: 85×85 cm metal kaide, 4 mermer. Flanş seçeneği vardır.']},
+{n:'Klasik İpli 50',k:'Kare 2–3 m, yuvarlak Ø 2–3 m',p:[16],s:16,g:[{h:'Kare',c:KC,r:['2 × 2 m|280|190|280|8 kg','2,5 × 2,5 m|250|190|250|9,3 kg','3 × 3 m|295|215|295|12 kg']},{h:'Yuvarlak',c:YC,r:['Ø 2 m|285|195|210|285|7,8 kg','Ø 2,5 m|285|195|210|285|9 kg','Ø 3 m|270|185|200|270|11 kg']}],t:['Direk Ø 50 mm, 8 kol 15×25 mm.','Kaide: Ø 60 cm mozaik beton, 70×70 cm mermer (120 kg) veya flanş.']},
+{n:'Klasik İpli 60',k:'Kare 2,5–4 m, yuvarlak Ø 3–4 m',p:[17],s:17,g:[{h:'Kare',c:KC,r:['2,5 × 2,5 m|255|195|255|13 kg','3 × 3 m|295|200|295|16 kg','3,5 × 3,5 m|310|210|310|17 kg','4 × 4 m|325|220|325|18,5 kg']},{h:'Yuvarlak',c:YC,r:['Ø 3 m|270|185|200|270|14 kg','Ø 3,5 m|310|210|225|310|15,5 kg','Ø 4 m|325|220|235|325|17 kg']}],t:['Direk Ø 60 mm, 8 kol 20×30 mm.','Kaide: Ø 60 cm mozaik beton, 70×70 cm mermer (120 kg) veya flanş.']},
+{n:'Ahşap Teak',k:'Yuvarlak Ø 2,5 · Ø 3 m',p:[19],s:19,g:[{c:['Ölçü','Yükseklik','Alt açıklık'],r:['Ø 2,5 ve Ø 3 m|265|215']}],t:TEAK},
+{n:'Makrome',k:'Yuvarlak Ø 2,5 m',p:[20],s:20,g:[{c:['Ölçü','Yükseklik','Alt açıklık'],r:['Ø 2,5 m|265|215']}],t:TEAK},
+{n:'Bohem Saz',k:'Yuvarlak Ø 2,5 m',p:[21],s:21,g:[{c:['Ölçü','Yükseklik','Alt açıklık'],r:['Ø 2,5 m|265|215']}],t:TEAK},
+{n:'Komorebi',k:'Konsept, yuvarlak Ø 2,5 m',p:[22],s:22,g:[{c:['Ölçü','Direk','Kollar'],r:['Ø 2,5 m|Ø 50 mm|15×25 mm']}],t:['Alüminyum gövde, ipli makara, akrilik kumaş.']},
+{n:'Juba',k:'Ekonomik, yuvarlak Ø 3 m',p:[23],s:23,g:[{c:['Ölçü','Gölge alanı','Ağırlık'],r:['Ø 3 m|7 m²|16 kg']}],t:['Yandan gövdeli, 360° pedallı dönüş. X ayak veya beton ayak.','Koli: 187 × 33,5 × 14 cm.']},
+{n:'Equiles',k:'Ekonomik, kare 2,5 × 2,5 m',p:[23],s:23,g:[{c:['Ölçü','Gölge alanı','Ağırlık'],r:['2,5 × 2,5 m|Yaklaşık 6 m²|17 kg']}],t:['Yandan gövdeli, 360° pedallı dönüş. X ayak veya beton ayak.','Koli: 187 × 33,5 × 14 cm.']},
+{n:'Archilla',k:'Ekonomik, yuvarlak Ø 2,7 m',p:[23],s:23,g:[{c:['Ölçü','Gölge alanı','Ağırlık'],r:['Ø 2,7 m|6 m²|6 kg']}],t:['Ortadan gövdeli, eklemli direk. Ayak ayrı satılır.','Koli: 140 × 14 × 14 cm.']}];
+const GUIDE=[[2,'Hikâyemiz'],[4,'Bütün modeller, bir bakışta'],[12,'Eko mu, Lüks mü?'],[24,'Opsiyonel ürünler'],[26,'Kaide ve ayak seçenekleri'],[27,'Hangi zemine hangi kaide?'],[28,'Akrilik mi, polyester mi?'],[29,'Renk skalası'],[30,'Garanti'],[31,'Yedek parça'],[32,'Kurumsal referanslar'],[35,'Sipariş süreci']];
+const T={1:'Suncool şemsiye kataloğu'};GUIDE.forEach(g=>T[g[0]]=g[1]);MODELS.forEach(m=>m.p.forEach(p=>T[p]=T[p]?T[p]+', '+m.n:m.n));
+
 let book=document.getElementById('book');const pages=[];
-function buildPages(){book.innerHTML='';pages.length=0;for(let i=1;i<=N;i++){const d=document.createElement('div');d.className='pg';const im=new Image();im.src='pages/p-'+String(i).padStart(2,'0')+'.jpg?v=3';im.alt='Sayfa '+i;im.draggable=false;d.appendChild(im);book.appendChild(d);pages.push(d);}}
+function buildPages(){book.innerHTML='';pages.length=0;for(let i=1;i<=N;i++){const d=document.createElement('div');d.className='pg';const im=new Image();im.alt=T[i]?T[i]+', sayfa '+i:'Sayfa '+i;im.draggable=false;d.appendChild(im);book.appendChild(d);pages.push(d);}}
+// yalnız yakındaki sayfaları indir
+function near(i){for(let k=Math.max(0,i-2);k<=Math.min(N-1,i+4);k++){const im=pages[k].firstChild;if(!im.src)im.src='pages/p-'+String(k+1).padStart(2,'0')+V;}}
 buildPages();
 function size(){const s=document.getElementById('stage');const aw=s.clientWidth,ah=s.clientHeight;const portrait=aw<ah*1.0||aw<700;
  let h=Math.min(ah-24,(portrait?aw:aw/2)*H/W);return {w:Math.floor(h*W/H),h:Math.floor(h)};}
-let pf,z,cur=0;
+const fromHash=()=>{const m=/^#s(\d+)$/.exec(location.hash);return m?Math.max(1,Math.min(N,+m[1]))-1:0;};
+let pf,z,cur=fromHash();
 const cnt=document.getElementById('cnt');
 function mk(){
- z=size();book.style.width=(z.w*2)+"px";book.style.maxWidth="100%";
+ near(cur);z=size();book.style.width=(z.w*2)+"px";book.style.maxWidth="100%";
  pf=new St.PageFlip(book,{width:z.w,height:z.h,size:'fixed',showCover:true,maxShadowOpacity:.5,mobileScrollSupport:false,flippingTime:900,usePortrait:true,startZIndex:0,autoSize:false,startPage:cur});
  pf.loadFromHTML(pages);
  pf.on('flip',upd);upd();
 }
-function upd(){const i=pf.getCurrentPageIndex();cur=i;cnt.textContent=(i+1)+' / '+N;
+function upd(){const i=pf.getCurrentPageIndex();cur=i;near(i);cnt.textContent=(i+1)+' / '+N;
+ try{history.replaceState(null,'','#s'+(i+1));}catch(e){}
+ document.getElementById('fy').href=ask(names());
  if(pf.getOrientation()==='landscape'){book.style.transform=i===0?'translateX(-'+z.w/2+'px)':(i>=N-1?'translateX('+z.w/2+'px)':'none');}else book.style.transform='none';}
+// görünen sayfalar (masaüstünde yan yana iki sayfa)
+function seen(){const a=[cur+1];if(pf&&pf.getOrientation()==='landscape'&&cur>0&&cur<N-1)a.push(cur+2);return a;}
+function names(){return MODELS.filter(m=>seen().some(p=>m.p.includes(p))).map(m=>m.n);}
+function ask(n){return WA+encodeURIComponent(n.length?'Merhaba, online katalogda '+n.join(' ve ')+(n.length>1?' modellerini':' modelini')+' inceledim. Fiyat bilgisi alabilir miyim?':'Merhaba, online kataloğunuzu inceledim. Fiyat bilgisi alabilir miyim?');}
+function goTo(p){near(p-1);pf.turnToPage(p-1);upd();}
 mk();
+addEventListener('hashchange',()=>{const i=fromHash();if(!seen().includes(i+1))goTo(i+1);});
 document.getElementById('prev').onclick=()=>pf.flipPrev();
 document.getElementById('next').onclick=()=>pf.flipNext();
 const fsb=document.getElementById('fs'),de=document.documentElement;
 if(!(de.requestFullscreen||de.webkitRequestFullscreen))fsb.style.display='none';
 fsb.onclick=()=>{const f=document.fullscreenElement||document.webkitFullscreenElement;
  if(f)(document.exitFullscreen||document.webkitExitFullscreen).call(document);else(de.requestFullscreen||de.webkitRequestFullscreen).call(de);};
-addEventListener('keydown',e=>{if(zv.classList.contains('on')){if(e.key==='Escape')closeZ();if(e.key==='ArrowRight')zgo(1);if(e.key==='ArrowLeft')zgo(-1);return;}
+addEventListener('keydown',e=>{const o=document.querySelector('.sheet.on');if(o){if(e.key==='Escape')shut(o);return;}if(zv.classList.contains('on')){if(e.key==='Escape')closeZ();if(e.key==='ArrowRight')zgo(1);if(e.key==='ArrowLeft')zgo(-1);return;}
  if(e.key==='ArrowRight')pf.flipNext();if(e.key==='ArrowLeft')pf.flipPrev();});
 // resize: sayfayı yeniden kurar, adresi/yenilemeyi bozmaz
 let t,lw=innerWidth,lh=innerHeight;
@@ -77,8 +148,13 @@ const zv=document.getElementById('zv'),zi=document.getElementById('zi'),zs=docum
 let zp=0,zscale=1;
 function zbase(){return Math.min(zs.clientWidth,(zs.clientHeight)*W/H);}
 function zapply(){zi.style.width=(zbase()*zscale)+'px';}
-function zshow(){zi.src='hi/h-'+String(zp+1).padStart(2,'0')+'.jpg?v=3';zc.textContent=(zp+1)+' / '+N;zscale=1;zapply();zs.scrollTop=0;zs.scrollLeft=0;}
+function zshow(){zi.src='hi/h-'+String(zp+1).padStart(2,'0')+V;zc.textContent=(zp+1)+' / '+N;zscale=innerWidth<700?2:innerHeight<501?3:1;zapply();zs.scrollTop=0;zs.scrollLeft=0;}
 function zgo(d){zp=Math.max(0,Math.min(N-1,zp+d));zshow();}
+// iki parmakla büyütme
+let pd=0,ps=1;const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+zs.addEventListener('touchstart',e=>{if(e.touches.length===2){pd=dist(e.touches);ps=zscale;}},{passive:true});
+zs.addEventListener('touchmove',e=>{if(e.touches.length!==2||!pd)return;e.preventDefault();zz(Math.max(1,Math.min(4,ps*dist(e.touches)/pd))/zscale);},{passive:false});
+zs.addEventListener('touchend',e=>{if(e.touches.length<2)pd=0;});
 function openZ(){zp=pf.getCurrentPageIndex();zv.classList.add('on');zshow();}
 function closeZ(){zv.classList.remove('on');}
 function zz(f){const cx=(zs.scrollLeft+zs.clientWidth/2)/zi.clientWidth,cy=(zs.scrollTop+zs.clientHeight/2)/zi.clientHeight;
@@ -88,5 +164,25 @@ document.getElementById('zp').onclick=()=>zgo(-1);document.getElementById('zn').
 document.getElementById('zpl').onclick=()=>zz(1.4);document.getElementById('zo').onclick=()=>zz(1/1.4);
 zi.addEventListener('dblclick',()=>{zscale>1.5?(zscale=1,zapply()):zz(2)});
 document.getElementById('stage').addEventListener('dblclick',e=>{if(e.target.closest('#book'))openZ();});
-setTimeout(()=>document.getElementById('load').remove(),600);setTimeout(()=>document.getElementById('hint').style.opacity=0,6000);
+// modeller ve ölçüler panelleri
+const $=i=>document.getElementById(i),pad=n=>String(n).padStart(2,'0');let back=null;
+function open_(o){back=document.activeElement;o.classList.add('on');o.querySelector('.x').focus();}
+function shut(o){o.classList.remove('on');back&&back.focus();}
+document.querySelectorAll('.sheet').forEach(o=>o.addEventListener('click',e=>{if(e.target===o||e.target.closest('.x'))shut(o);}));
+$('mg').innerHTML=MODELS.map((m,i)=>`<button data-p="${m.s}"><img loading="lazy" alt="" src="kart/m${i+1}.webp"><b>${m.n}</b><small>${m.k}</small></button>`).join('');
+$('gl').innerHTML=GUIDE.map(g=>`<button data-p="${g[0]}">${g[1]}</button>`).join('')+'<a href="Suncool-Katalog.pdf" download>Kataloğu PDF indir (10 MB)</a>';
+$('sm').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){shut($('sm'));goTo(+b.dataset.p);}});
+$('chips').innerHTML=MODELS.map((m,i)=>`<button data-i="${i}">${m.n}</button>`).join('');
+function sizes(i){const m=MODELS[i];[...$('chips').children].forEach((b,k)=>{b.setAttribute('aria-pressed',k===i);if(k===i)b.scrollIntoView({block:'nearest',inline:'center'});});
+ $('sz').innerHTML=m.g.map(g=>(g.h?`<h3>${g.h}</h3>`:'')+`<table><thead><tr>${g.c.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${g.r.map(r=>`<tr>${r.split('|').map((v,k)=>`<td data-l="${g.c[k]}">${v}${/^\d+$/.test(v)?' cm':''}</td>`).join('')}</tr>`).join('')}</tbody></table>`).join('')
+ +m.t.map(t=>`<p>${t}</p>`).join('')+`<div class="go"><button data-p="${m.s}">Katalogda gör</button><a target="_blank" rel="noopener" href="${ask([m.n])}">Fiyat iste</a></div>`;$('sz').scrollTop=0;}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b)sizes(+b.dataset.i);};
+$('sz').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){shut($('ss'));goTo(+b.dataset.p);}});
+$('bm').onclick=()=>open_($('sm'));
+$('bs').onclick=()=>{open_($('ss'));const v=seen();sizes(Math.max(0,MODELS.findIndex(m=>v.some(p=>m.p.includes(p)))));};
+// paylaşma: açık olan sayfanın bağlantısı
+let mt;function say(t){$('msg').textContent=t;$('msg').classList.add('on');clearTimeout(mt);mt=setTimeout(()=>$('msg').classList.remove('on'),2500);}
+$('sh').onclick=async()=>{const url=location.href;if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:'Suncool Şemsiye Kataloğu',url});return;}catch(e){if(e.name==='AbortError')return;}}
+ try{await navigator.clipboard.writeText(url);say('Bu sayfanın bağlantısı kopyalandı');}catch(e){say(url);}};
+setTimeout(()=>document.getElementById('load').remove(),300);setTimeout(()=>document.getElementById('hint').style.opacity=0,6000);
 </script></body></html>
